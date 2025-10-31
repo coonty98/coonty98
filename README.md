@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+👋 Hi, I’m Tyler Coon<br><br>I’m an aspiring IT professional passionate about automation, system administration, and continuous improvement. I enjoy troubleshooting complex problems, streamlining workflows, and learning how different technologies fit together to build reliable systems.<br><br>In my homelab, I experiment with Docker, Proxmox, Linux, and Windows Server to deploy and manage self-hosted services, test automation scripts, and simulate real-world IT environments. I’m currently expanding my skills in cloud platforms, scripting (Bash/PowerShell/Python), and DevOps fundamentals to prepare for an entry-level IT or Cloud/DevOps role.<br><br>💡 Interests: System Administration · IT Automation · DevOps · Cloud Infrastructure<br> <br>📁 Check out my repositories for homelab projects, IT tools, and automation experiments that reflect my learning journey and hands-on experience.
 
-<!--
-**coonty98/coonty98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+:page_with_curl: Check out my Wiki where I document my homelab and projects!<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Tybax Wiki](https://img.shields.io/badge/Tybax%20Wiki-%230077B5.svg?style=flat&logo=Wiki.js&logoColor=white)](https://wiki.tybax.com) 
 
-Here are some ideas to get you started:
+> “Quality is never an accident; it is always the result of intelligent effort.” <br>– John Ruskin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tyler-coon-053a4b189) 
+
+# 💻 Tech Stack:
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=plastic&logo=Linux&logoColor=black) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-%23663399.svg?style=plastic&logo=CSS&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=plastic&logo=gunicorn&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=plastic&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=plastic&logo=confluence&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=plastic&logo=pi-hole&logoColor=white)
+
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=coonty98&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
